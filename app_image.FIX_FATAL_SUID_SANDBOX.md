@@ -1,7 +1,7 @@
 
 # Fix for 'FATAL' error running (Electron based) AppImage
 
-**ISSUE**: `FATAL`
+**Issue**: `FATAL`
 `The SUID sandbox helper binary was found, but is not configured correctly.`
 
 ---
@@ -32,7 +32,7 @@ To make this permanent without typing the flag every time, you can create
 a simple alias in your `~/.bashrc` or `~/.zshrc`:
 
 ```bash
-alias runbooks='./SomeApp-0.1-xxx.AppImage --no-sandbox'
+alias someapp='./SomeApp-0.1-xxx.AppImage --no-sandbox'
 ```
 
 ### 2. The Permanent Fix: Enable Unprivileged User Namespaces
